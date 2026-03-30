@@ -1,0 +1,152 @@
+[
+  {
+    "filename": "A Handbook on Employee Relations and Labour Laws in India - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\A Handbook on Employee Relations and Labour Laws in India - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:32:59.023016",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2531,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\A Handbook on Employee Relations and Labour Laws in India - PDF Drive.txt"
+  },
+  {
+    "filename": "A People\u2019s Constitution_ The Everyday Life of Law in the Indian Republic by Rohit De - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\A People\u2019s Constitution_ The Everyday Life of Law in the Indian Republic by Rohit De - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:32:59.135576",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2631,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\A People\u2019s Constitution_ The Everyday Life of Law in the Indian Republic by Rohit De - PDF Drive.txt"
+  },
+  {
+    "filename": "Banking Laws In India - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Banking Laws In India - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:32:59.220531",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2660,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Banking Laws In India - PDF Drive.txt"
+  },
+  {
+    "filename": "BNS2023.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\BNS2023.pdf",
+    "extraction_time": "2026-01-02T12:32:59.565490",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 396474,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\BNS2023.txt"
+  },
+  {
+    "filename": "company law - The Institute of Company Secretaries of India, The ICSI - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\company law - The Institute of Company Secretaries of India, The ICSI - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:00.425665",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2473,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\company law - The Institute of Company Secretaries of India, The ICSI - PDF Drive.txt"
+  },
+  {
+    "filename": "Indian Feminisms_ Law Patriarchies and Feminism in India by Geetanjali Gangoli - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Indian Feminisms_ Law Patriarchies and Feminism in India by Geetanjali Gangoli - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:00.535687",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2403,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Indian Feminisms_ Law Patriarchies and Feminism in India by Geetanjali Gangoli - PDF Drive.txt"
+  },
+  {
+    "filename": "Indian Penal Code Book.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Indian Penal Code Book.pdf",
+    "extraction_time": "2026-01-02T12:33:00.956408",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 4484833,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Indian Penal Code Book.txt"
+  },
+  {
+    "filename": "labour laws in india - NCIB PDF (197 Pages).pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\labour laws in india - NCIB PDF (197 Pages).pdf",
+    "extraction_time": "2026-01-02T12:33:17.238239",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2310,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\labour laws in india - NCIB PDF (197 Pages).txt"
+  },
+  {
+    "filename": "Law and Democracy in Contemporary India_ Constitution, Contact Zone, and Performing Rights Download (229 Pages).pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Law and Democracy in Contemporary India_ Constitution, Contact Zone, and Performing Rights Download (229 Pages).pdf",
+    "extraction_time": "2026-01-02T12:33:17.356318",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2680,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Law and Democracy in Contemporary India_ Constitution, Contact Zone, and Performing Rights Download (229 Pages).txt"
+  },
+  {
+    "filename": "Law of Business Contracts in India (Law and Criminal Justice System) by Sairam Bhat - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Law of Business Contracts in India (Law and Criminal Justice System) by Sairam Bhat - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:17.439397",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2440,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Law of Business Contracts in India (Law and Criminal Justice System) by Sairam Bhat - PDF Drive.txt"
+  },
+  {
+    "filename": "OVERVIEW OF CYBER LAWS IN INDIA - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\OVERVIEW OF CYBER LAWS IN INDIA - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:17.515106",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2433,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\OVERVIEW OF CYBER LAWS IN INDIA - PDF Drive.txt"
+  },
+  {
+    "filename": "Review Of The Indian Evidence Act, 1872 - Law Commission of India PDF ( Free _ 223 Pages ).pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\Review Of The Indian Evidence Act, 1872 - Law Commission of India PDF ( Free _ 223 Pages ).pdf",
+    "extraction_time": "2026-01-02T12:33:17.588869",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2283,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\Review Of The Indian Evidence Act, 1872 - Law Commission of India PDF ( Free _ 223 Pages ).txt"
+  },
+  {
+    "filename": "THE CONSTITUTION OF INDIA - Ministry of Law and Justice - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\THE CONSTITUTION OF INDIA - Ministry of Law and Justice - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:17.675012",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2342,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\THE CONSTITUTION OF INDIA - Ministry of Law and Justice - PDF Drive.txt"
+  },
+  {
+    "filename": "The Indian penal code - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\The Indian penal code - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:17.751766",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2286,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\The Indian penal code - PDF Drive.txt"
+  },
+  {
+    "filename": "The Wheel of Law_ India's Secularism in Comparative Constitutional Context by Gary J. Jacobsohn - PDF Drive.pdf",
+    "filepath": "D:\\lawConnect\\backend\\docs\\The Wheel of Law_ India's Secularism in Comparative Constitutional Context by Gary J. Jacobsohn - PDF Drive.pdf",
+    "extraction_time": "2026-01-02T12:33:17.838152",
+    "method": "pymupdf",
+    "success": true,
+    "char_count": 2305,
+    "error": null,
+    "output_file": "D:\\lawConnect\\backend\\data\\raw_text\\The Wheel of Law_ India's Secularism in Comparative Constitutional Context by Gary J. Jacobsohn - PDF Drive.txt"
+  }
+]

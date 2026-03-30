@@ -1,0 +1,44 @@
+# LawConnect Flask Server
+# Additional requirements for Flask
+
+# Core Flask
+Flask>=3.0.0
+flask-cors>=4.0.0
+flask-jwt-extended>=4.6.0
+flask-sqlalchemy>=3.1.0
+flask-migrate>=4.0.0
+
+# Database
+PyMySQL>=1.1.0
+SQLAlchemy>=2.0.0
+
+# Password hashing
+bcrypt>=4.1.0
+
+# File handling
+Werkzeug>=3.0.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Text Processing
+nltk>=3.8.0
+regex>=2023.0.0
+
+# Embeddings & Vector Store
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Model Inference (for API server)
+transformers>=4.36.0
+accelerate>=0.25.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+
+# Speech (optional - for voice input)
+faster-whisper>=0.9.0
